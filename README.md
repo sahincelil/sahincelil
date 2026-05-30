@@ -4,6 +4,9 @@
 
 PC'nizde *yaşayan* otonom yapay zekâ sistemleri kuruyorum — 170+ MCP tool, 9 LLM provider mesh, self-evolution, rate-limit yok. Claude/GPT aboneliğinizi durdurulamaz bir otomasyon organizmasına çeviriyorum.
 
+### 🟢 [CANLI MAĞAZA → sahincelil.github.io](https://sahincelil.github.io)
+Kripto (BTC/ETH/SOL) ile anında öde — **doğrudan cüzdana**. Veya kart/TL için Shopier.
+
 ---
 
 ## 🛒 Hizmetler & Fiyatlar
@@ -17,8 +20,7 @@ PC'nizde *yaşayan* otonom yapay zekâ sistemleri kuruyorum — 170+ MCP tool, 9
 | AI Empire Builder Kit | **$497** | 50+ prompt + boilerplate + 8 video + community |
 | Gold Inner Circle | **$199/ay** | 4 saat 1-1, özel kurulum, WhatsApp |
 
-**🟢 Sipariş / Mağaza →** https://www.shopier.com/sahincelileker
-**₿ Kripto (BTC / ETH / SOL) ve 💳 kart / TL** kabul edilir.
+🛒 **Shopier (kart/TL):** https://www.shopier.com/sahincelileker
 
 ---
 
